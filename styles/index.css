@@ -1,6 +1,11 @@
+html {
+  min-height: 100%;
+}
+
 body {
   text-align: center;
-  background-color: rgb(58, 226, 245);
+  background-image: linear-gradient(to bottom, rgb(58, 226, 245), rgb(74, 249, 220));
+  background-repeat: no-repeat;
   font-family: Verdana, Geneva, Tahoma, sans-serif;
   padding: 50px;
   padding-top: 10px !important;
@@ -34,12 +39,12 @@ body {
 }
 .leftSide { 
   grid-area: leftSide; 
-  padding: 3px;
+  padding: 10px;
 }
 .body { grid-area: body; }
 .rightSide { 
   grid-area: rightSide; 
-  padding: 3px;
+  padding: 10px;
 }
 .footer { grid-area: footer; }
 
@@ -76,9 +81,12 @@ a {
      1px -1px 0 #ea791d,
     -1px  1px 0 #ea791d,
      1px  1px 0 #ea791d;
+  height: 36px;
+  line-height: 36px;
+  transition: font-size .01s;
 }
 
 a:hover {
-  font-size: 29px;
+  font-size: 26px;
   
 }
