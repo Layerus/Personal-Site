@@ -4,7 +4,6 @@ html {
 
 body {
   text-align: center;
-  /*background-image: linear-gradient(to bottom, rgb(58, 226, 245), rgb(74, 249, 220)); */
   background-image: linear-gradient(to bottom, #dfc7a7, #e6b679);
   background-repeat: no-repeat;
   font-family: Verdana, Geneva, Tahoma, sans-serif;
@@ -145,8 +144,9 @@ a:hover {
   z-index: 100000;
 }
 
+/*Blinking animation on DNI */
 .blink {
-  animation: blink 1s step-end infinite;
+  animation: blink .7s step-end infinite;
 }
 
 @keyframes blink {
