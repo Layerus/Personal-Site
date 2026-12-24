@@ -4,7 +4,8 @@ html {
 
 body {
   text-align: center;
-  background-image: linear-gradient(to bottom, rgb(58, 226, 245), rgb(74, 249, 220));
+  /*background-image: linear-gradient(to bottom, rgb(58, 226, 245), rgb(74, 249, 220)); */
+  background-image: linear-gradient(to bottom, #dfc7a7, #e6b679);
   background-repeat: no-repeat;
   font-family: Verdana, Geneva, Tahoma, sans-serif;
   padding: 50px;
@@ -22,6 +23,7 @@ body {
     "footer footer footer" auto
     / auto 1fr auto;
   gap: 2px;
+  grid-template-columns: 220px minmax(0, 1fr) 200px;
 }
 
 .InfoBox {
@@ -39,12 +41,18 @@ body {
 }
 .leftSide { 
   grid-area: leftSide; 
-  padding: 10px;
+  padding: 3px;
+  overflow-y: auto;
+  contain: size;
 }
+
 .body { grid-area: body; }
+
 .rightSide { 
   grid-area: rightSide; 
-  padding: 10px;
+  padding: 3px;
+  overflow-y: auto;
+  contain: size;
 }
 .footer { grid-area: footer; }
 
@@ -88,5 +96,46 @@ a {
 
 a:hover {
   font-size: 26px;
-  
+}
+
+.leftSide img {
+  box-sizing: border-box;
+  max-width: 90%;
+  border: 8px ridge rgb(114, 71, 36);
+  margin-top: 5px;
+  transition: transform 2.3s;
+}
+
+.leftSide img:hover {
+  transform: scale(1.005);
+  position: relative;
+  z-index: 10000;
+}
+
+.rightSide img {
+  box-sizing: border-box;
+  max-width: 90%;
+  margin-top: 10px;
+}
+
+.Top1 {
+  border: 8px ridge #f4c843 !important;
+}
+
+.Top2 {
+  border:8px ridge #dcdcdc !important;
+}
+
+.footer img {
+  box-sizing: border-box;
+  max-height: 40px;
+  border-radius: 5px;
+  transition: transform 1.5s;
+  margin-top: 10px;
+}
+
+.footer img:hover {
+  transform: scale(1.05);
+  position: relative;
+  z-index: 100000;
 }
